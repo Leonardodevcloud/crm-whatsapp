@@ -31,11 +31,11 @@ export default function EmbedNav() {
         window.top.postMessage({ type: 'VOLTAR_TUTTS' }, '*');
       } else {
         // Não está em iframe — redirecionar
-        window.location.href = 'https://www.centraltutts.online';
+        window.location.href = 'https://central.tutts.com.br';
       }
     } catch (e) {
       // Erro de cross-origin — fallback
-      window.open('https://www.centraltutts.online', '_top');
+      window.open('https://central.tutts.com.br', '_top');
     }
   };
 
