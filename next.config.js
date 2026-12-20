@@ -19,7 +19,7 @@ const nextConfig = {
           { key: 'X-Frame-Options', value: 'ALLOWALL' },
           // DOMINIO_CENTRAL_TUTTS_V1: a Central mudou para central.tutts.com.br. Os
           // enderecos antigos continuam liberados (app instalado / links antigos).
-          { key: 'Content-Security-Policy', value: "frame-ancestors 'self' https://central.tutts.com.br https://www.centraltutts.online https://centraltutts.online https://tutts-frontend.vercel.app http://localhost:*" },
+          { key: 'Content-Security-Policy', value: "frame-ancestors 'self' https://central.tutts.com.br https://tutts-frontend.vercel.app http://localhost:*" },
           { key: 'X-Content-Type-Options', value: 'nosniff' },
           { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
         ],
